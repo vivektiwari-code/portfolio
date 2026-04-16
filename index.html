@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vivek Tiwari Portfolio</title>
+
+  <style>
+    /* 🔥 Animated Gradient Background */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+      background: linear-gradient(-45deg, #0b3d46, #1f6f78, #06262b, #0f2027);
+      background-size: 400% 400%;
+      animation: gradientBG 10s ease infinite;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      padding: 40px 20px;
+    }
+
+    /* 🔥 Image */
+    img {
+      width: 180px;
+      height: 180px;
+      border-radius: 12px;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 3px solid #ff5c35;
+      box-shadow: 0 0 20px rgba(255, 92, 53, 0.6);
+    }
+
+    h1 {
+      font-size: 38px;
+      margin: 10px 0;
+    }
+
+    h3 {
+      color: #ddd;
+      margin-bottom: 20px;
+    }
+
+    /* 🔥 Glass Card */
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(15px);
+      border-radius: 15px;
+      border: 1px solid rgba(255,255,255,0.2);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+      padding: 20px;
+      margin: 20px auto;
+      width: 300px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .section {
+      margin: 30px 0;
+    }
+
+    /* 🔥 Buttons */
+    a {
+      display: block;
+      margin: 12px auto;
+      padding: 12px;
+      width: 220px;
+      background: #ff5c35;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 0 10px #ff5c35;
+    }
+
+    a:hover {
+      background: #e04a2a;
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #ff5c35, 0 0 40px #ff5c35;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Photo -->
+    <img src="your-photo.jpeg" alt="Vivek">
+
+    <!-- Name -->
+    <h1>Vivek Tiwari</h1>
+    <h3>Aspiring Software Developer</h3>
+
+    <!-- Contact -->
+    <div class="card">
+      <p>📧 vipul790631@gmail.com</p>
+      <p>📱 6396076970</p>
+    </div>
+
+    <!-- Links -->
+    <div class="section">
+      <a href="https://www.linkedin.com/in/vivek-tiwari-801359282" target="_blank">LinkedIn</a>
+      <a href="https://www.instagram.com/vivek_tiwari__49" target="_blank">Instagram</a>
+      <a href="https://wa.me/916396076970" target="_blank">WhatsApp</a>
+    </div>
+
+    <!-- About -->
+    <div class="card">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate aspiring software developer with strong interest in technology
+        and problem solving. I enjoy building projects and improving my coding skills.
+      </p>
+    </div>
+
+    <!-- Skills -->
+    <div class="card">
+      <h2>Skills</h2>
+      <p>Java ⚡ | Python 🐍 | HTML & CSS 🌐 | Problem Solving 🧠</p>
+    </div>
+
+    <!-- Projects -->
+    <div class="card">
+      <h2>Projects</h2>
+      <p>📌 Student Management System (Java)</p>
+      <p>📌 Portfolio Website (HTML & CSS)</p>
+      <p>📌 Problem Solving Practice</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
